@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="88.088745mm"
+   height="100mm"
+   viewBox="0 0 312.12547 354.33071"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="FantasyRiders_logo_1escudo-2.svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4"
+     inkscape:cx="5.9934271"
+     inkscape:cy="187.62507"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer3"
+     showgrid="false"
+     inkscape:window-width="1366"
+     inkscape:window-height="710"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Dibujo"
+     style="display:inline"
+     transform="translate(220.20805,-737.37868)" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Dibujo 1"
+     style="display:inline"
+     transform="translate(220.20805,-737.37868)">
+    <ellipse
+       style="display:inline;opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.90487909;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path3353"
+       cx="-63.515038"
+       cy="825.50555"
+       rx="57.52446"
+       ry="57.416729" />
+    <ellipse
+       style="display:inline;opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.32183114;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+       id="path4140"
+       ry="46.53109"
+       rx="47.673664"
+       cy="824.28363"
+       cx="-64.361382" />
+    <path
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.30162635px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -92.384987,802.34498 c -13.981803,21.69616 -7.018085,31.42345 -4.95529,43.95127 9.555533,2.72497 18.910631,5.65038 26.069136,10.77237 1.337987,-3.62535 1.714324,-7.38809 0.215446,-11.41871 -7.85674,9.85336 -15.590316,-5.43687 -13.573187,-12.92685 -5.699529,-10.12602 -10.464408,-20.25205 -7.756105,-30.37808 z"
+       id="path4211"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccc" />
+    <path
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.30162635px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -63.730482,782.52382 c -9.490082,9.19431 -16.632905,21.20533 -20.036608,37.70329 24.56085,19.32029 21.551165,29.20855 15.727658,38.13419 l 8.833346,8.40245 8.833342,-7.7561 c -2.926074,-6.35737 -4.21877,-14.23146 4.093501,-31.02443 -11.891336,-8.15854 -18.942311,-21.89082 -17.451239,-45.4594 z"
+       id="path4213"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.30162635px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -33.99874,803.85311 c 3.025038,14.43649 0.533526,23.61913 -4.955289,29.94719 3.655301,11.38086 -5.653531,15.9697 -10.126029,15.08132 l 0.898753,8.1239 c 6.594735,-4.60629 13.189467,-8.63559 19.784198,-12.43285 3.509776,-15.13425 3.428244,-29.22586 -5.601633,-40.71956 z"
+       id="path4215"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccc" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="Letras"
+     style="display:inline"
+     transform="translate(220.20805,-737.37868)" />
+</svg>
