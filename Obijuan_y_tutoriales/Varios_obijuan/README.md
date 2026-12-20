@@ -1,6 +1,6 @@
 # Varios obijuan
 
-Modelos originales de Obijuan guardados como referencia y base de otros diseños. Ver [PROCEDENCIA_obijuan.md](../PROCEDENCIA_obijuan.md).
+Modelos originales de Obijuan guardados como referencia y base de otros diseños. Ver [PROCEDENCIA_obijuan.md](../../PROCEDENCIA_obijuan.md).
 
 _Descripción provisional escrita a partir de los nombres de los archivos; corrígela si no es exacta._
 

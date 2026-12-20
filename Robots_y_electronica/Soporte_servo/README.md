@@ -1,6 +1,6 @@
 # Soporte servo
 
-Soporte para servo Emax ES08A y variante para chincheta. Parte del `Servo-position-dashboard` de Obijuan (ver [PROCEDENCIA_obijuan.md](../PROCEDENCIA_obijuan.md)).
+Soporte para servo Emax ES08A y variante para chincheta. Parte del `Servo-position-dashboard` de Obijuan (ver [PROCEDENCIA_obijuan.md](../../PROCEDENCIA_obijuan.md)).
 
 _Descripción provisional escrita a partir de los nombres de los archivos; corrígela si no es exacta._
 

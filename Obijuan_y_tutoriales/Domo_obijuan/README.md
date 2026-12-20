@@ -1,6 +1,6 @@
 # Domo obijuan
 
-Domo 3D de Obijuan (`02-domo-3D`), guardado como base y referencia. Ver [PROCEDENCIA_obijuan.md](../PROCEDENCIA_obijuan.md).
+Domo 3D de Obijuan (`02-domo-3D`), guardado como base y referencia. Ver [PROCEDENCIA_obijuan.md](../../PROCEDENCIA_obijuan.md).
 
 _Descripción provisional escrita a partir de los nombres de los archivos; corrígela si no es exacta._
 
