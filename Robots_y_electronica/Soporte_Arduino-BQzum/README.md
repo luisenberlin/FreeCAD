@@ -8,6 +8,16 @@ Me he basado en el modelo de la Alhambra (de Obijuan), que tiene una forma simil
 * Soporte con texto.
 * Soporte con texto y chinchetas para poder sujertar.
 
+<!-- galeria:inicio -->
+
+## Subcarpetas
+
+| Carpeta | Imágenes |
+|---|---|
+| [**soporte-icezum-alhambra**](soporte-icezum-alhambra/)<br><sub>Subcarpeta de Soporte_Arduino-BQzum.<br>3 ficheros</sub> | <img src="soporte-icezum-alhambra/preview/icezum_alhambra-support.fcstd.png" width="90"> <img src="soporte-icezum-alhambra/preview/soporte-icezumalhambra.stl.png" width="90"> |
+
+<!-- galeria:fin -->
+
 <!-- catalogo:inicio -->
 
 ## Contenido de esta carpeta

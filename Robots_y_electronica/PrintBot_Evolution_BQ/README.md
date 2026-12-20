@@ -10,6 +10,16 @@ He realizado algunas mejoras y modificaciones en las piezas para que se adaptase
 
 Ahora me gustaría poder incluir donde el zumbador un led rgb para dar color al robot y enganchar un par de leds donde los guardabarros de las ruedas para hacer como de luces.
 
+<!-- galeria:inicio -->
+
+## Subcarpetas
+
+| Carpeta | Imágenes |
+|---|---|
+| [**PrintBot EVOLUTION STL**](PrintBot_EVOLUTION_STL/)<br><sub>Subcarpeta de PrintBot_Evolution_BQ.<br>14 ficheros</sub> | <img src="PrintBot_EVOLUTION_STL/preview/EVOLUTION_Rueda.stl.png" width="90"> <img src="PrintBot_EVOLUTION_STL/preview/EVOLUTION_Cuerpo.stl.png" width="90"> <img src="PrintBot_EVOLUTION_STL/preview/EVOLUTION_Portapilas.stl.png" width="90"> <img src="PrintBot_EVOLUTION_STL/preview/EVOLUTION_Sujeta_miniservo.stl.png" width="90"> |
+
+<!-- galeria:fin -->
+
 <!-- catalogo:inicio -->
 
 ## Contenido de esta carpeta

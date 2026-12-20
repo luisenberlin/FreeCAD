@@ -4,6 +4,17 @@ Ejercicios de tutoriales y proyectos propios.
 
 _Descripción provisional escrita a partir de los nombres de los archivos; corrígela si no es exacta._
 
+<!-- galeria:inicio -->
+
+## Subcarpetas
+
+| Carpeta | Imágenes |
+|---|---|
+| [**Tutorial**](Tutorial/)<br><sub>Subcarpeta de 00_Proyectos3D.<br>166 ficheros</sub> | <img src="Tutorial/preview/T33-ej1-recipiente-prisma-pentagonal-torsion.fcstd.png" width="90"> <img src="Tutorial/preview/T29-ej3-prisma-pentagonal-torsion.fcstd.png" width="90"> <img src="Tutorial/preview/T33-ej3-jarron.fcstd.png" width="90"> <img src="Tutorial/preview/T29-ej1-prisma-triangular-torsion.fcstd.png" width="90"> |
+| [**Yo maker**](Yo_maker/)<br><sub>Subcarpeta de 00_Proyectos3D.<br>31 ficheros</sub> | <img src="Yo_maker/preview/pcb-led_Luis.fcstd.png" width="90"> <img src="Yo_maker/preview/pcb-led.fcstd.png" width="90"> <img src="Yo_maker/pcb-led/preview/pcb-led-05.jpg.png" width="90"> <img src="Yo_maker/pcb-led/preview/pcb-led-06.jpg.png" width="90"> |
+
+<!-- galeria:fin -->
+
 <!-- catalogo:inicio -->
 
 ## Contenido de esta carpeta

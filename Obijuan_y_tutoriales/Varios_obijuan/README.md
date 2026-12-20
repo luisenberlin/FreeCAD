@@ -4,6 +4,16 @@ Modelos originales de Obijuan guardados como referencia y base de otros diseños
 
 _Descripción provisional escrita a partir de los nombres de los archivos; corrígela si no es exacta._
 
+<!-- galeria:inicio -->
+
+## Subcarpetas
+
+| Carpeta | Imágenes |
+|---|---|
+| [**Domo**](Domo/)<br><sub>Subcarpeta de Varios_obijuan.<br>14 ficheros</sub> | <img src="Domo/preview/02-domo-3D.fcstd.png" width="90"> <img src="Domo/preview/hub-6.stl.png" width="90"> <img src="Domo/preview/Domo_conectorHexagonal_x20.stl.png" width="90"> <img src="Domo/preview/hub-5.stl.png" width="90"> |
+
+<!-- galeria:fin -->
+
 <!-- catalogo:inicio -->
 
 ## Contenido de esta carpeta

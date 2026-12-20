@@ -4,6 +4,16 @@ Subcarpeta de `00_Proyectos3D`.
 
 _Descripción provisional escrita a partir de los nombres de los archivos; corrígela si no es exacta._
 
+<!-- galeria:inicio -->
+
+## Subcarpetas
+
+| Carpeta | Imágenes |
+|---|---|
+| [**pcb-led**](pcb-led/)<br><sub>Subcarpeta de 00_Proyectos3D/Yo_maker.<br>25 ficheros</sub> | <img src="pcb-led/preview/pcb-led-05.jpg.png" width="90"> <img src="pcb-led/preview/pcb-led-06.jpg.png" width="90"> <img src="pcb-led/preview/pcb-led-mounting-08-1.png.png" width="90"> |
+
+<!-- galeria:fin -->
+
 <!-- catalogo:inicio -->
 
 ## Contenido de esta carpeta

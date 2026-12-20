@@ -4,6 +4,16 @@ Piezas sueltas: muro de Playmobil, rosca de apertura de mueble, Arduino Bumper y
 
 _Descripción provisional escrita a partir de los nombres de los archivos; corrígela si no es exacta._
 
+<!-- galeria:inicio -->
+
+## Subcarpetas
+
+| Carpeta | Imágenes |
+|---|---|
+| [**Sueltos raiz**](Sueltos_raiz/)<br><sub>Subcarpeta de Personalizados_logos_y_tipografias/Varios.<br>3 ficheros</sub> | <img src="Sueltos_raiz/preview/Muro_playmobil.stl.png" width="90"> <img src="Sueltos_raiz/preview/Arduino_Bumper_0006.stl.png" width="90"> |
+
+<!-- galeria:fin -->
+
 <!-- catalogo:inicio -->
 
 ## Contenido de esta carpeta

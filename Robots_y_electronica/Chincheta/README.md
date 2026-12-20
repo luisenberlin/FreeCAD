@@ -4,6 +4,16 @@ Gracias a los tutoriales de Obijuan, la red está creando candidad de soportes p
 
 Aquí voy dejando algunos de los que yo he usado y de los que he ido creando o modificando.
 
+<!-- galeria:inicio -->
+
+## Subcarpetas
+
+| Carpeta | Imágenes |
+|---|---|
+| [**stl**](stl/)<br><sub>Subcarpeta de Chincheta.<br>8 ficheros</sub> | <img src="stl/preview/board-clamp_x4.stl.png" width="90"> <img src="stl/preview/board-clamp_x3.stl.png" width="90"> <img src="stl/preview/board-clamp_x2.stl.png" width="90"> <img src="stl/preview/board-clamp_x5.stl.png" width="90"> |
+
+<!-- galeria:fin -->
+
 <!-- catalogo:inicio -->
 
 ## Contenido de esta carpeta

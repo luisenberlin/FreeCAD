@@ -4,6 +4,16 @@ Subcarpeta de `PrintBot_Evolution_BQ`.
 
 _Descripción provisional escrita a partir de los nombres de los archivos; corrígela si no es exacta._
 
+<!-- galeria:inicio -->
+
+## Subcarpetas
+
+| Carpeta | Imágenes |
+|---|---|
+| [**EVOLUTION Base**](EVOLUTION_Base/)<br><sub>Subcarpeta de PrintBot_Evolution_BQ/PrintBot_EVOLUTION_STL.<br>7 ficheros</sub> | <img src="EVOLUTION_Base/preview/Base_3mm.stl.png" width="90"> <img src="EVOLUTION_Base/preview/Base_2%2C75mm.stl.png" width="90"> <img src="EVOLUTION_Base/preview/Base_3mm_mod_IR_individuales.stl.png" width="90"> |
+
+<!-- galeria:fin -->
+
 <!-- catalogo:inicio -->
 
 ## Contenido de esta carpeta
