@@ -24,6 +24,7 @@ Los proyectos están agrupados en carpetas por categoría (las mismas de este ca
 </tr><tr>
 <td valign="top" align="center" width="25%"><a href="Robots_y_electronica/Riego_motor_engranaje/"><img src="Robots_y_electronica/Riego_motor_engranaje/preview/Engraneje_mover_motor-riego.fcstd.png" width="130"></a><br><a href="Robots_y_electronica/Riego_motor_engranaje/"><b>Riego motor engranaje</b></a><br><sub>Es una pieza que he ayudado a motar a un alumno para un proyecto que está realizando de un invernadero co…</sub></td>
 <td valign="top" align="center" width="25%"><a href="Robots_y_electronica/Chincheta/"><img src="Robots_y_electronica/Chincheta/preview/Hueco_chincheta.FCStd.png" width="130"></a><br><a href="Robots_y_electronica/Chincheta/"><b>Chincheta</b></a><br><sub>Gracias a los tutoriales de Obijuan, la red está creando candidad de soportes para enganchar sensores, ac…</sub></td>
+<td valign="top" align="center" width="25%"><a href="Robots_y_electronica/Soporte_Arduino-UNO_protoboard/"><img src="Robots_y_electronica/Soporte_Arduino-UNO_protoboard/preview/Soporte_UNO_protoboard.stl.png" width="130"></a><br><a href="Robots_y_electronica/Soporte_Arduino-UNO_protoboard/"><b>Soporte Arduino UNO + protoboard</b></a><br><sub>Soporte de una sola pieza para un Arduino UNO y una protoboard de 830 puntos (en pruebas).</sub></td>
 </tr></table>
 
 ### Soportes, hogar y utilidades — carpeta `Soportes_hogar_y_utilidades`
