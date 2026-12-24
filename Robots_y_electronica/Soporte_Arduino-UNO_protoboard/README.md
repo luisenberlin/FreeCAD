@@ -4,30 +4,52 @@ Soporte de una sola pieza para tener juntos un Arduino UNO y una protoboard de 8
 
 Parte de mi [soporte para la Zum de BQ](../Soporte_Arduino-BQzum/), que a su vez se basa en el de la Alhambra (de Obijuan).
 
-<img src="preview/Soporte_UNO_protoboard.stl.png" width="360">
+<img src="preview/Soporte_UNO_logo_protoboard_chinchetas.stl.png" width="360">
 
-**Estado:** en pruebas. Impresa la plantilla de 2 capas (las formas en planta encajan); el soporte completo se está imprimiendo.
+**Estado:** versión `v3`. El marco del Arduino encaja perfecto con la Elegoo UNO R3 (53 mm de ancho; una placa de 54 mm no entra). La pestaña nueva de la protoboard está por probar.
 
-* Arduino abajo, con el USB a la izquierda y huecos para el USB y la alimentación.
-* Suelo abierto bajo la placa para las soldaduras, con un marco ampliado alrededor de las soldaduras (Elegoo UNO R3).
-* Protoboard arriba, con un clic en cada lado corto.
-* Tamaño: 170,6 × 156,1 × 13,1 mm.
+<img src="Fotos/v2_con_placas.jpg" width="420">
 
-## Plantilla de prueba
+*Segunda versión impresa, con la placa y la protoboard.*
 
-| Plantilla impresa con la placa | Contorno de las soldaduras |
+## Modelos a elegir
+
+| Modelo | Logo | Protoboard | Chinchetas |
+|---|---|---|---|
+| `Soporte_UNO_basico.stl` | | | |
+| `Soporte_UNO_logo.stl` | sí | | |
+| `Soporte_UNO_logo_chinchetas.stl` | sí | | sí |
+| `Soporte_UNO_logo_protoboard.stl` | sí | sí | |
+| `Soporte_UNO_logo_protoboard_chinchetas.stl` | sí | sí | sí |
+
+Se imprimen planos, sin soportes, en PLA con capa de 0,2 mm y 3 paredes. Antes de uno con protoboard conviene probar `Prueba_clic_lateral.stl`, que es pequeño.
+
+* Arduino abajo, con el USB a la izquierda; suelo abierto para las soldaduras y esquinas rectas a la izquierda.
+* Dos enganches para el Arduino: un fleje horizontal de 26 mm con un diente que pisa la placa 0,75 mm.
+* Protoboard arriba, con un clic en cada lado corto. Se mete inclinada: primero un extremo y después el otro.
+
+## Cómo llegué hasta aquí
+
+| Versión | Qué pasó |
 |---|---|
-| <img src="foto_plantilla.jpg" width="300"> | <img src="foto_contorno_soldaduras.jpg" width="300"> |
+| Plantilla de 2 capas | Las formas en planta encajaban. |
+| 1.ª (sin marca) | Se rompieron los clics y las esquinas rectas no entraban. |
+| 2.ª (sin marca) | La protoboard quedó perfecta, pero el Arduino bailaba. |
+| `v3` | Menos holgura, enganches en fleje y pestaña de la protoboard más larga. |
 
-Sobre la segunda foto marqué (en magenta) hasta dónde podía ampliarse el hueco bajo la placa.
+| Plantilla | Contorno de las soldaduras |
+|---|---|
+| <img src="Fotos/plantilla_2capas.jpg" width="300"> | <img src="Fotos/contorno_soldaduras.jpg" width="300"> |
 
-## Cómo probarlo
+| 1.ª versión | Lo que había que ampliar |
+|---|---|
+| <img src="Fotos/v1_soporte.jpg" width="300"> | <img src="Fotos/v1_marcas.jpg" width="300"> |
 
-1. `Plantilla_2capas.stl` (0,4 mm): comprueba las medidas en planta, los pivotes y los apoyos.
-2. `Prueba_clic_lateral.stl`: un lado corto a altura completa, para ver cuánto aprieta el clic.
-3. `Soporte_UNO_protoboard.stl`: la pieza entera.
+| 2.ª versión | `v3`: marco del Arduino |
+|---|---|
+| <img src="Fotos/v2_soporte.jpg" width="300"> | <img src="Fotos/v3_marco_con_arduino.jpg" width="300"> |
 
-El script `modifica.py` genera el `.FCStd` y los STL a partir de una copia del soporte de la Zum.
+La versión va grabada por detrás, en el apoyo de arriba a la derecha del Arduino. El script `modifica.py` genera el `.FCStd` y los STL a partir de una copia del soporte de la Zum.
 
 <!-- catalogo:inicio -->
 
@@ -36,16 +58,12 @@ El script `modifica.py` genera el `.FCStd` y los STL a partir de una copia del s
 | Vista previa | Fichero | Qué es | Fecha |
 |---|---|---|---|
 | <img src="preview/Soporte_UNO_protoboard.FCStd.png" width="120"> | `Soporte_UNO_protoboard.FCStd` | Diseño editable de FreeCAD. | 22/12/2026 |
-| <img src="preview/Soporte_UNO_protoboard.stl.png" width="120"> | `Soporte_UNO_protoboard.stl` | Soporte completo. Tamaño 170.6×156.1×13.1 mm. | 22/12/2026 |
-| <img src="preview/Plantilla_2capas.stl.png" width="120"> | `Plantilla_2capas.stl` | Plantilla de prueba de 2 capas (0,4 mm). | 22/12/2026 |
-| <img src="preview/Prueba_clic_lateral.stl.png" width="120"> | `Prueba_clic_lateral.stl` | Prueba de un lateral con su clic. Tamaño 18.0×61.6×13.1 mm. | 22/12/2026 |
+| <img src="preview/Prueba_clic_lateral.stl.png" width="120"> | `Prueba_clic_lateral.stl` | Prueba de un lateral con su clic. Tamaño 18.0×61.6×14.2 mm. | 22/12/2026 |
 |  | `modifica.py` | Script de FreeCAD que genera el diseño y los STL. | 22/12/2026 |
-|  | `DISEÑO.md` | Decisiones del diseño. | 22/12/2026 |
-|  | `PLAN.md` | Plan de trabajo. | 22/12/2026 |
-|  | `Soporte_UNO_protoboard.gcode.3mf` | Pieza entera laminada para Bambu Lab P2S (PLA, capa 0,2 mm). | 22/12/2026 |
-|  | `Plantilla_2capas.gcode.3mf` | Plantilla laminada para Bambu Lab P2S (PLA, capa 0,2 mm). | 22/12/2026 |
-|  | `Prueba_clic_lateral.gcode.3mf` | Prueba del clic, laminada para Bambu Lab P2S (PLA, capa 0,2 mm). | 22/12/2026 |
-| <img src="foto_plantilla.jpg" width="120"> | `foto_plantilla.jpg` | Foto de la plantilla impresa con la placa. | 22/12/2026 |
-| <img src="foto_contorno_soldaduras.jpg" width="120"> | `foto_contorno_soldaduras.jpg` | La misma foto con el contorno marcado. | 22/12/2026 |
+| <img src="preview/Soporte_UNO_basico.stl.png" width="120"> | `Soporte_UNO_basico.stl` | Solo el marco del Arduino. Tamaño 75.2×59.9×7.0 mm. | 24/12/2026 |
+| <img src="preview/Soporte_UNO_logo.stl.png" width="120"> | `Soporte_UNO_logo.stl` | Marco con el logo. Tamaño 75.2×71.0×7.0 mm. | 24/12/2026 |
+| <img src="preview/Soporte_UNO_logo_chinchetas.stl.png" width="120"> | `Soporte_UNO_logo_chinchetas.stl` | Marco con logo y chinchetas. Tamaño 75.2×97.5×7.0 mm. | 24/12/2026 |
+| <img src="preview/Soporte_UNO_logo_protoboard.stl.png" width="120"> | `Soporte_UNO_logo_protoboard.stl` | Arduino y protoboard con logo. Tamaño 170.6×129.6×14.1 mm. | 24/12/2026 |
+| <img src="preview/Soporte_UNO_logo_protoboard_chinchetas.stl.png" width="120"> | `Soporte_UNO_logo_protoboard_chinchetas.stl` | Arduino y protoboard con logo y chinchetas. Tamaño 170.6×156.1×14.1 mm. | 24/12/2026 |
 
 <!-- catalogo:fin -->
