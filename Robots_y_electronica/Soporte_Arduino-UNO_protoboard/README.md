@@ -6,11 +6,11 @@ Parte de mi [soporte para la Zum de BQ](../Soporte_Arduino-BQzum/), que a su vez
 
 <img src="preview/Soporte_UNO_logo_protoboard_chinchetas.stl.png" width="360">
 
-**Estado:** versión `v3`. El marco del Arduino encaja perfecto con la Elegoo UNO R3 (53 mm de ancho; una placa de 54 mm no entra). La pestaña nueva de la protoboard está por probar.
+**Estado:** versión `v3`. El marco del Arduino encaja perfecto con la Elegoo UNO R3 (53 mm de ancho; una placa de 54 mm no entra). Impreso el modelo con logo y protoboard: la sujeta bien.
 
-<img src="Fotos/v2_con_placas.jpg" width="420">
+<img src="Fotos/v3_soporte_protoboard.jpg" width="420">
 
-*Segunda versión impresa, con la placa y la protoboard.*
+*Versión `v3` impresa (logo y protoboard), con la placa y la protoboard.*
 
 ## Modelos a elegir
 
@@ -22,7 +22,7 @@ Parte de mi [soporte para la Zum de BQ](../Soporte_Arduino-BQzum/), que a su vez
 | `Soporte_UNO_logo_protoboard.stl` | sí | sí | |
 | `Soporte_UNO_logo_protoboard_chinchetas.stl` | sí | sí | sí |
 
-Se imprimen planos, sin soportes, en PLA con capa de 0,2 mm y 3 paredes. Antes de uno con protoboard conviene probar `Prueba_clic_lateral.stl`, que es pequeño.
+Se imprimen planos, sin soportes, en PLA con capa de 0,2 mm y 3 paredes. Con `Prueba_clic_lateral.stl` se puede comprobar antes el clic de la protoboard.
 
 * Arduino abajo, con el USB a la izquierda; suelo abierto para las soldaduras y esquinas rectas a la izquierda.
 * Dos enganches para el Arduino: un fleje horizontal de 26 mm con un diente que pisa la placa 0,75 mm.
@@ -65,5 +65,8 @@ La versión va grabada por detrás, en el apoyo de arriba a la derecha del Ardui
 | <img src="preview/Soporte_UNO_logo_chinchetas.stl.png" width="120"> | `Soporte_UNO_logo_chinchetas.stl` | Marco con logo y chinchetas. Tamaño 75.2×97.5×7.0 mm. | 24/12/2026 |
 | <img src="preview/Soporte_UNO_logo_protoboard.stl.png" width="120"> | `Soporte_UNO_logo_protoboard.stl` | Arduino y protoboard con logo. Tamaño 170.6×129.6×14.1 mm. | 24/12/2026 |
 | <img src="preview/Soporte_UNO_logo_protoboard_chinchetas.stl.png" width="120"> | `Soporte_UNO_logo_protoboard_chinchetas.stl` | Arduino y protoboard con logo y chinchetas. Tamaño 170.6×156.1×14.1 mm. | 24/12/2026 |
+| <img src="preview/Soporte_UNO_logo.3mf.png" width="120"> | `Soporte_UNO_logo.3mf` | Proyecto de Bambu Studio del modelo con logo. | 25/12/2026 |
+| <img src="preview/Soporte_UNO_logo_protoboard.3mf.png" width="120"> | `Soporte_UNO_logo_protoboard.3mf` | Proyecto de Bambu Studio del modelo con logo y protoboard. | 25/12/2026 |
+| <img src="preview/Soporte_UNO_logo_protoboard_chinchetas.3mf.png" width="120"> | `Soporte_UNO_logo_protoboard_chinchetas.3mf` | Proyecto de Bambu Studio del modelo completo, con chinchetas. | 25/12/2026 |
 
 <!-- catalogo:fin -->
